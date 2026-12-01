@@ -114,7 +114,9 @@
       padding: 24px 28px;
     }
     .project p { margin: 0; font-size: 14px; color: var(--muted); }
-    .project a { font-weight: 600; }
+    .project strong { color: var(--text); font-weight: 600; }
+    .project .project-url { margin-top: 4px; }
+    .project a { font-weight: 500; }
 
     .company + .company { margin-top: 20px; }
     .company-name {
@@ -253,7 +255,8 @@
 
       <section class="side-section project" aria-labelledby="project-h">
         <h2 id="project-h">Side project</h2>
-        <p><a href="https://instrumenteq.com">InstrumentEQ</a> — Mac menu bar app that uses AI to split streaming audio into instruments.</p>
+        <p><strong>InstrumentEQ</strong> — Mac menu bar app that uses AI to split streaming audio into instruments.</p>
+        <p class="project-url"><a href="https://instrumenteq.com">instrumenteq.com ↗</a></p>
       </section>
 
       <section class="side-section edu" aria-labelledby="edu-h">
