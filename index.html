@@ -121,6 +121,7 @@
     .project-icon svg { width: 22px; height: 22px; stroke: var(--accent); }
     .project h3 { margin: 0; font-size: 17px; }
     .project p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+    .project-link { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 500; }
 
     .company + .company { margin-top: 20px; }
     .company-name {
@@ -157,8 +158,16 @@
 
     /* Tablet & mobile */
     @media (max-width: 900px) {
-      .page { grid-template-columns: 1fr; gap: 32px; padding: 32px 20px 48px; }
-      .sidebar { position: static; }
+      .page { display: flex; flex-direction: column; gap: 32px; padding: 32px 20px 48px; }
+      .sidebar { display: contents; }
+      .intro { order: 1; }
+      .contact { order: 2; margin-top: -8px; }
+      .main { order: 3; }
+      .side-section { order: 4; }
+      .print-btn { order: 5; }
+      .chips { display: block; }
+      .chip { background: none; padding: 0; border-radius: 0; font-size: 14px; color: var(--muted); white-space: normal; }
+      .chip:not(:last-child)::after { content: ", "; }
       .intro { display: grid; grid-template-columns: auto 1fr; gap: 0 16px; align-items: center; }
       .intro .avatar { grid-row: span 2; width: 60px; height: 60px; font-size: 22px; border-radius: 16px; }
       .intro h1 { margin: 0; font-size: 26px; }
@@ -266,8 +275,9 @@
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
           </div>
           <div>
-            <h3><a href="https://instrumenteq.com">InstrumentEQ</a></h3>
+            <h3>InstrumentEQ</h3>
             <p>Mac menu bar app that uses AI to split streaming audio into instruments.</p>
+            <a class="project-link" href="https://instrumenteq.com">instrumenteq.com ↗</a>
           </div>
         </div>
       </section>
