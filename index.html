@@ -113,15 +113,8 @@
       box-shadow: var(--shadow);
       padding: 24px 28px;
     }
-    .project { display: flex; gap: 16px; align-items: flex-start; }
-    .project-icon {
-      width: 44px; height: 44px; border-radius: 12px; flex: none;
-      background: var(--accent-soft); display: grid; place-items: center;
-    }
-    .project-icon svg { width: 22px; height: 22px; stroke: var(--accent); }
-    .project h3 { margin: 0; font-size: 17px; }
-    .project p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
-    .project-link { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 500; }
+    .project p { margin: 0; font-size: 14px; color: var(--muted); }
+    .project a { font-weight: 600; }
 
     .company + .company { margin-top: 20px; }
     .company-name {
@@ -258,6 +251,11 @@
         </div>
       </section>
 
+      <section class="side-section project" aria-labelledby="project-h">
+        <h2 id="project-h">Side project</h2>
+        <p><a href="https://instrumenteq.com">InstrumentEQ</a> — Mac menu bar app that uses AI to split streaming audio into instruments.</p>
+      </section>
+
       <section class="side-section edu" aria-labelledby="edu-h">
         <h2 id="edu-h">Education</h2>
         <p>M.S., Biomedical Engineering<span>University of Florida</span></p>
@@ -268,20 +266,6 @@
     </aside>
 
     <main class="main">
-      <section aria-labelledby="project-h">
-        <h2 id="project-h">Project</h2>
-        <div class="card project">
-          <div class="project-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
-          </div>
-          <div>
-            <h3>InstrumentEQ</h3>
-            <p>Mac menu bar app that uses AI to split streaming audio into instruments.</p>
-            <a class="project-link" href="https://instrumenteq.com">instrumenteq.com ↗</a>
-          </div>
-        </div>
-      </section>
-
       <section aria-labelledby="exp-h">
         <h2 id="exp-h">Experience</h2>
         <div class="card">
